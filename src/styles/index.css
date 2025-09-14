@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --accent-color: #3385d9; }
+
+
+html, body, #root { height: 100%; }
+
+:root {
+  --brand: 34 197 94; /* emerald vibe for accents if needed */
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow p-6;
+}

@@ -1,0 +1,35 @@
+{
+  "name": "language-course-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "electron-dist/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:build": "tsc -p tsconfig.electron.json",
+    "electron": "electron ./electron-dist/main.js",
+    "wait:web": "wait-on http://localhost:5173",
+    "start": "concurrently -n WEB,ELEC -c blue,yellow \"npm:dev\" \"npm:__elec:ready\"",
+    "__elec:ready": "npm run wait:web && npm run electron:build && npm run electron"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.2",
+    "@types/react": "^18.3.7",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^9.2.1",
+    "electron": "^30.5.1",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.10",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.2",
+    "wait-on": "^8.0.5"
+  }
+}

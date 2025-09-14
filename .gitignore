@@ -1,0 +1,33 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Electron build output
+electron-dist/
+*.asar
+
+# Tests / coverage / caches
+coverage/
+.tmp/
+.cache/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.sw?
